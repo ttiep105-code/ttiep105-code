@@ -1,10 +1,14 @@
 <div align="center">
 
- 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e293b&height=220&section=header&text=ttiep105-code&fontSize=55&fontColor=e2e8f0&fontAlignY=45&desc=Software%20Developer%20%E2%80%A2%20Backend%20%26%20AI&descAlignY=68&descSize=18" width="100%" alt="Banner" />
+  <h1>👋 Xin chào, mình là Tiếp</h1>
+  <p><b>Software Developer &nbsp;•&nbsp; Web & Desktop Apps &nbsp;•&nbsp; AI & System Architecture</b></p>
+
+  <p>
+    Mình là một lập trình viên đam mê công nghệ, thích khám phá cách hệ thống vận hành và biến những ý tưởng phức tạp thành sản phẩm đơn giản, hiệu quả. 
+    Hiện tại, mình tập trung vào phát triển phần mềm, xây dựng API/cơ sở dữ liệu và ứng dụng AI để giải quyết các bài toán thực tế.
+  </p>
 
   <br/>
-
 
   <a href="https://github.com/ttiep105-code">
     <img src="https://img.shields.io/badge/GITHUB-TTIEP105--CODE-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -17,7 +21,6 @@
   </a>
 
   <br/><br/>
-
 
   <p>
     Xin chào! Mình là <b>Tiếp</b> — lập trình viên yêu thích xây dựng phần mềm gọn gàng, hệ thống thực tế và ứng dụng AI vào đời sống.
