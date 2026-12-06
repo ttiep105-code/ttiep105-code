@@ -1,11 +1,11 @@
 <div align="center">
 
-  <!-- 1. BANNER CHÍNH (Thay link ảnh banner của bạn vào src) -->
+ 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e293b&height=220&section=header&text=ttiep105-code&fontSize=55&fontColor=e2e8f0&fontAlignY=45&desc=Software%20Developer%20%E2%80%A2%20Backend%20%26%20AI&descAlignY=68&descSize=18" width="100%" alt="Banner" />
 
   <br/>
 
-  <!-- 2. HÀNG NÚT LIÊN HỆ (Shields.io Badges) -->
+
   <a href="https://github.com/ttiep105-code">
     <img src="https://img.shields.io/badge/GITHUB-TTIEP105--CODE-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
@@ -18,7 +18,7 @@
 
   <br/><br/>
 
-  <!-- 3. DÒNG GIỚI THIỆU NGẮN -->
+
   <p>
     Xin chào! Mình là <b>Tiếp</b> — lập trình viên yêu thích xây dựng phần mềm gọn gàng, hệ thống thực tế và ứng dụng AI vào đời sống.
   </p>
