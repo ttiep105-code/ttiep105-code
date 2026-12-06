@@ -1,6 +1,6 @@
 <div align="center">
 
-  <h1>👋 Xin chào, mình là Tiếp</h1>
+  <h1>👋 Xin chào, mình là Tiệp</h1>
   <p><b>Software Developer &nbsp;•&nbsp; Web & Desktop Apps &nbsp;•&nbsp; AI & System Architecture</b></p>
 
   <p>
