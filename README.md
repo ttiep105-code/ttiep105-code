@@ -9,7 +9,7 @@
   <a href="https://github.com/ttiep105-code">
     <img src="https://img.shields.io/badge/GITHUB-TTIEP105--CODE-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="mailto:email_cua_ban@gmail.com">
+  <a href="mailto:ttiep105@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-LIÊN_HỆ-0f172a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://www.facebook.com/bethokhongvui">
