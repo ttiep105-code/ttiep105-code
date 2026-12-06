@@ -12,7 +12,7 @@
   <a href="mailto:email_cua_ban@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-LIÊN_HỆ-0f172a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://facebook.com/link_cua_ban">
+  <a href="https://www.facebook.com/bethokhongvui">
     <img src="https://img.shields.io/badge/FACEBOOK-KẾT_NỐI-0f172a?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
   </a>
 
