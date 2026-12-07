@@ -23,7 +23,7 @@
   <br/><br/>
 
   <p>
-    Xin chào! Mình là <b>Tiếp</b> — lập trình viên yêu thích xây dựng phần mềm gọn gàng, hệ thống thực tế và ứng dụng AI vào đời sống.
+    Xin chào! Mình là <b>Tiệp</b> — lập trình viên yêu thích xây dựng phần mềm gọn gàng, hệ thống thực tế và ứng dụng AI vào đời sống.
   </p>
 
 </div>
